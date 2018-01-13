@@ -1,5 +1,4 @@
 # Beginning of Season Troubleshooting Guide
-======
 * Update the roboRio firmware/image
 * Update the radio firmware
 * Update the Talon firmware (via web dashboard)
