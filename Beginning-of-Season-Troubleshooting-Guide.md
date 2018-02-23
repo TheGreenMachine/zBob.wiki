@@ -8,3 +8,5 @@
 * Make sure you have the latest version of CTRE Lifeboat installed
 * Make sure all your libraries are updated
 * Update your IDE
+* Make sure you have the latest version of GradleRIO installed and built, and make sure it is included in the creation of all new projects
+* Check programming bag to see if it has all of the necessary cables/ all joysticks are functional
