@@ -1,0 +1,5 @@
+In FIRST Power Up, the Field Management Software (FMS) gained the ability to send data to the driver station. This was used to communicate which side of each scale or switch belonged to each alliance. using the .getGameSpecificMessage method, one can access this data and parse the resulting string to figure out which particular autonomous configuration should run. As this randomization occurs after the robots have been placed onto the field, logic has been placed into all files that contain the name AutonomousCommand to run an optimal route. Seperate commands exist for each side of both the scale and switch, with a 2 cube approach taken for all near scale autonomous modes. 
+
+**EXTREMELY IMPORTANT** 
+
+In order to get the data from the FMS at the correct time, a while loop that waits for data from the FMS must be placed in the initialization.
