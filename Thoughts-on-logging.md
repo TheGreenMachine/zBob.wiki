@@ -9,7 +9,7 @@ Most delays are caused by either a lot of I/O (input/output) or expensive calcul
 
 Usually you can't really change anything with controlling Talons or reading from gyros, but we can try to improve logging and reduce unneeded System.out.println calls.  These calls aren't just expensive in terms of system resources, but normally we are formatting doubles and longs as strings and doing string concatenation as part of the call, and that can eat up a lot of CPU.
 
-One way to do this may be to use "tinylog" for logging.  tinylog is a light-weight Java logging library that can be configured to write the log messages in a separate thread.  This means that slow file access will not mess up the robot function.
+One way to do this may be to use "tinylog" for logging (http://www.tinylog.org/).  tinylog is a light-weight Java logging library that can be configured to write the log messages in a separate thread.  This means that slow file access will not mess up the robot function.
 
 In order to use tinylog, add this to the build.gradle dependencies:
 
