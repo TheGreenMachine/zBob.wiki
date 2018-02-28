@@ -34,3 +34,4 @@ This will create two log writers.  The first will log all info calls to the cons
 
 So all Logger.info("message") calls will go to both the robot.log file and System.out. All Logger.debug("message") calls will only go to the robot.log file.
 
+Note that **_all_** System.out.println() calls should then be replaced with Logger.info(), and all existing calls to log data should be replaced with Logger.debug().
