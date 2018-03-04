@@ -9,11 +9,13 @@ In a terminal, type the following
 ```
 ssh lvuser@10.18.16.2
 
-(if an ECDSA Key/Fingerprint error is thrown, type:) ssh-keygen -R 10.18.16.2
+(if an ECDSA Key/Fingerprint error is thrown, type:) 
+        ssh-keygen -R 10.18.16.2
 
 mv drivetrain.properties.[name/identifier] drivetrain.properties
 
-(if prompted to overwrite, enter:) y
+(if prompted to overwrite, enter:)
+        y
 
 exit
 ```
