@@ -19,4 +19,4 @@ mv drivetrain.properties.[name/identifier] drivetrain.properties
 
 exit
 ```
-You ca also rename the correct file from an IDE that could display the properties file.
+You can also rename the correct file from an IDE that could display the properties file.
