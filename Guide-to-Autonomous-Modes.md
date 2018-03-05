@@ -2,4 +2,4 @@ In FIRST Power Up, the Field Management Software (FMS) gained the ability to sen
 
 **EXTREMELY IMPORTANT** 
 
-In order to get the data from the FMS at the correct time, a while loop that waits for data from the FMS must be placed in the initialization.
+In order to get the data from the FMS at the correct time, a while loop inside a try catch that waits for data from the FMS must be placed in the initialization.
