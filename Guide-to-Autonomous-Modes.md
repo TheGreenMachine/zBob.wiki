@@ -8,14 +8,9 @@ Two specific selection options exist. One box in the Shuffleboard window selects
 
 # List of Auto Options
 * Center - 2 cube switch auto
-* Right
+* Right and Left
   * Switch
   * Scale, 2 cube capability if the alliance scale is on the same side as the robot starting position
   * Near only, only uses near scale or switch, or drives forward
   * Right Start NearSw-NearSc-FarSw, similar to near only, but also aims for far switch
-*Left
-  * Switch
-  * Scale, 2 cube capability if the alliance scale is on the same side as the robot starting position
-  * Near only, only uses near scale or switch, or drives forward
-  * Left Start NearSw-NearSc-FarSw, similar to near only, but also aims for far switch
 * Wait (debugging only) (Does nothing)
