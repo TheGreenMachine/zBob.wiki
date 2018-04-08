@@ -4,15 +4,18 @@ In FIRST Power Up, the Field Management Software (FMS) gained the ability to sen
 
 In order to get the data from the FMS at the correct time, a while loop inside a try catch that waits for data from the FMS must be placed in the initialization.
 
+Two specific selection options exist. One box in the Shuffleboard window selects the starting location, while the other box selects the target/possible combinations of targets.
+
 # List of Auto Options
-* Auto Run (performs auto-run; travels forwards 100 inches)
-* Center Start Auto (Starting in center, targets switch)
-* Left Start Switch Auto (Starting on left side, targets switch)
-* Right Start Switch Auto (Starting on right, targets switch)
-* Left Start Scale Auto (Starting on left side, targets scale)
-* Right Start Scale Auto (Starting on right, targets scale)
-* Left Start NearSw-NearSc-FarSw" (Starting on left, follows given priority list)
-* Right Start NearSw-NearSc-FarSw" (Starting on right, follows given priority list)
-* Left Start Near-Side Only (Starting on left, doesn't cross middle of field, targets switch>scale>auto-run)
-* Right Start Near-Side Only (Starting on right, doesn't cross middle of field, targets switch>scale>auto-run)
+* Center - 2 cube switch auto
+* Right
+  * Switch
+  * Scale, 2 cube capability if the alliance scale is on the same side as the robot starting position
+  * Near only, only uses near scale or switch, or drives forward
+  * Right Start NearSw-NearSc-FarSw, similar to near only, but also aims for far switch
+*Left
+  * Switch
+  * Scale, 2 cube capability if the alliance scale is on the same side as the robot starting position
+  * Near only, only uses near scale or switch, or drives forward
+  * Left Start NearSw-NearSc-FarSw, similar to near only, but also aims for far switch
 * Wait (debugging only) (Does nothing)
